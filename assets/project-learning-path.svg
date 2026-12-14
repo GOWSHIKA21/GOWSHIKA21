@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 116" width="100%" height="100%" role="img" aria-label="Free Learning Path Builder">
+  <defs>
+    <linearGradient id="lpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D1F" />
+      <stop offset="100%" stop-color="#0F1B3D" />
+    </linearGradient>
+    <linearGradient id="lpAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="578" height="114" rx="14" fill="url(#lpBg)" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2" />
+  <rect x="1" y="1" width="578" height="4" rx="2" fill="url(#lpAccent)" />
+
+  <!-- Subtle Roadmap Illustration -->
+  <g transform="translate(462, 24)" opacity="0.88">
+    <path d="M12,56 C28,56 26,18 48,18 C66,18 64,46 86,46" fill="none" stroke="#22D3EE" stroke-width="2" stroke-dasharray="4 3" />
+    <circle cx="12" cy="56" r="5" fill="#38BDF8" />
+    <circle cx="48" cy="18" r="5" fill="#22D3EE" />
+    <circle cx="86" cy="46" r="6" fill="#A855F7" />
+  </g>
+
+  <text x="24" y="34" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#38BDF8">
+    FEATURED PROJECT  •  01
+  </text>
+  <text x="24" y="66" font-family="'Segoe UI', 'Inter', -apple-system, sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">
+    Free Learning Path Builder
+  </text>
+  <text x="24" y="92" font-family="'Segoe UI', 'Inter', -apple-system, sans-serif" font-size="13.5" fill="#94A3B8">
+    AI-Powered Personalized Learning Platform
+  </text>
+</svg>

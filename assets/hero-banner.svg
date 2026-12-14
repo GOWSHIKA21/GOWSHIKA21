@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="100%" role="img" aria-label="Gowshika T - AI Engineering and Full-Stack Development">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816" />
+      <stop offset="52%" stop-color="#0B132B" />
+      <stop offset="100%" stop-color="#131136" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.65" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="45%" stop-color="#38BDF8" />
+      <stop offset="80%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+
+    <linearGradient id="pillGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.18" />
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-width="0.6" stroke-opacity="0.09" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="296" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background -->
+    <rect x="0" y="0" width="1200" height="300" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1200" height="300" fill="url(#techGrid)" />
+
+    <!-- Ambient Glows -->
+    <circle cx="190" cy="240" r="240" fill="url(#glowCyan)">
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1010" cy="70" r="260" fill="url(#glowPurple)">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="7s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Knowledge Graph / Neural Constellation Graphic (Right Side) -->
+    <g opacity="0.92">
+      <!-- Graph Edges -->
+      <g stroke-width="1.3" stroke-linecap="round">
+        <line x1="870" y1="75" x2="965" y2="115" stroke="#38BDF8" stroke-opacity="0.35" />
+        <line x1="965" y1="115" x2="1075" y2="68" stroke="#22D3EE" stroke-opacity="0.4" />
+        <line x1="965" y1="115" x2="1030" y2="188" stroke="#8B5CF6" stroke-opacity="0.45" />
+        <line x1="870" y1="75" x2="840" y2="175" stroke="#38BDF8" stroke-opacity="0.28" />
+        <line x1="840" y1="175" x2="940" y2="232" stroke="#22D3EE" stroke-opacity="0.35" />
+        <line x1="940" y1="232" x2="1030" y2="188" stroke="#A855F7" stroke-opacity="0.4" />
+        <line x1="1030" y1="188" x2="1128" y2="152" stroke="#38BDF8" stroke-opacity="0.38" />
+        <line x1="1075" y1="68" x2="1128" y2="152" stroke="#A855F7" stroke-opacity="0.32" />
+        <line x1="1030" y1="188" x2="1105" y2="242" stroke="#22D3EE" stroke-opacity="0.32" />
+        <line x1="840" y1="175" x2="965" y2="115" stroke="#8B5CF6" stroke-opacity="0.25" />
+      </g>
+
+      <!-- Outer Orbit Rings -->
+      <circle cx="965" cy="115" r="22" fill="none" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.3" stroke-dasharray="4 4">
+        <animateTransform attributeName="transform" type="rotate" from="0 965 115" to="360 965 115" dur="18s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1030" cy="188" r="18" fill="none" stroke="#A855F7" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="3 4">
+        <animateTransform attributeName="transform" type="rotate" from="360 1030 188" to="0 1030 188" dur="14s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Constellation Nodes -->
+      <circle cx="870" cy="75" r="5" fill="#38BDF8" />
+      <circle cx="965" cy="115" r="7.5" fill="#22D3EE">
+        <animate attributeName="r" values="6.5;8.5;6.5" dur="3.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1075" cy="68" r="5.5" fill="#A855F7" />
+      <circle cx="840" cy="175" r="4.5" fill="#0EA5E9" />
+      <circle cx="940" cy="232" r="5" fill="#38BDF8" />
+      <circle cx="1030" cy="188" r="6.5" fill="#8B5CF6">
+        <animate attributeName="r" values="5.5;7.5;5.5" dur="4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1128" cy="152" r="4.5" fill="#22D3EE" />
+      <circle cx="1105" cy="242" r="4" fill="#A855F7" />
+    </g>
+
+    <!-- Left Content -->
+    <g transform="translate(64, 52)">
+      <!-- Role Pill -->
+      <rect x="0" y="0" width="470" height="28" rx="14" fill="url(#pillGrad)" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1" />
+      <circle cx="16" cy="14" r="3.5" fill="#22D3EE">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+      </circle>
+      <text x="28" y="18.5" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#7DD3FC">
+        AI ENGINEERING  •  FULL-STACK  •  RAG &amp; KNOWLEDGE GRAPHS
+      </text>
+
+      <!-- Name -->
+      <text x="0" y="96" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="58" font-weight="800" letter-spacing="2.5" fill="url(#titleGrad)">
+        GOWSHIKA T
+      </text>
+
+      <!-- Tagline -->
+      <text x="2" y="138" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" font-weight="500" fill="#E2E8F0">
+        AI Engineering  |  Full-Stack Development  |  Building Intelligent Software Solutions
+      </text>
+
+      <!-- Accent Rule -->
+      <rect x="2" y="162" width="120" height="3" rx="1.5" fill="url(#borderGrad)" />
+
+      <!-- Metadata Strip -->
+      <text x="2" y="196" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#94A3B8">
+        B.E. Computer Science &amp; Engineering (2024–2028)   •   Reliance Foundation Scholar   •   Erode, India
+      </text>
+    </g>
+
+    <!-- Animated Bottom Scan Line -->
+    <rect x="-320" y="295" width="320" height="3" fill="url(#scanGrad)">
+      <animate attributeName="x" values="-320;1200" dur="5.5s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Card Border -->
+  <rect x="2" y="2" width="1196" height="296" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" />
+</svg>
